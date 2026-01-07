@@ -1,0 +1,27 @@
+/** @type {import('tailwindcss').Config} */
+export default {
+    content: [
+        "./resources/**/*.blade.php",
+        "./resources/**/*.js",
+        "./resources/**/*.vue",
+    ],
+    theme: {
+        extend: {
+            colors: {
+                primary: '#6366f1', /* Referans İndigo */
+                primaryHover: '#4f46e5',
+                primaryLight: '#e0e7ff',
+                darkBg: '#0f172a',
+                success: '#10b981',
+                danger: '#ef4444',
+                secondary: '#f4f5f7', // Keeping existing secondary just in case
+            },
+            fontFamily: {
+                sans: ['Segoe UI', 'Roboto', 'Helvetica', 'Arial', 'sans-serif'],
+                montserrat: ['Montserrat', 'sans-serif'],
+                roboto: ['Roboto', 'sans-serif'],
+            }
+        },
+    },
+    plugins: [],
+}

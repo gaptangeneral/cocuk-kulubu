@@ -1,0 +1,1 @@
+This is the COPY folder (cocukkulubu - Kopya). If you see this, you are serving the correct files.
